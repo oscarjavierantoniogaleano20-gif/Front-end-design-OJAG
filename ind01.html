@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My web application full-stack</title>
+    <!-- Materialize CSS-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/materialize-css/dist/css/materialize.min.css">
+    <link rel="stylesheet" href="sty01.css">
+</head>
+<body>
+    <div class="container">
+        <h4 class="center_align">Users register</h4>
+        <div class="row">
+            <form id="form01" class="col s12">
+                <div class="row">
+                    <div class="input-field col s12">
+                        <input id="name01" type="text" class="validate">
+                        <label for="name01">Name</label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-field col s12">
+                        <input id="email01" type="email" class="validate">
+                        <label for="email01">Email</label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-field col s12">
+                        <input id="personal_identification01" type="personal_identification" class="validate">
+                        <label for="personal_identification">Personal identification</label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-field col s12">
+                        <input id="password01" type="password" class="validate">
+                        <label for="password01">Password</label>
+                    </div>
+                </div>
+                <div class="center">
+                    <button class="btn waves-effect waves-light" type="submit">Register<i class="material-icons right"></i></button>
+                </div>
+            </form>
+            <div id="result" class="card-panel teal lighten-4"></div>
+        </div>
+    </div>
+    <!--Materialize JS-->
+    <script src="https://cdn.jsdelivr.net/npm/materialize-css/dist/js/materialize.min.js"></script>
+    <script src="scr01.js"></script>
+</body>
+</html>

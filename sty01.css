@@ -1,0 +1,21 @@
+body {
+    margin-top: 40px;
+    background-color: rgb(117,235,251);
+}
+
+#result {
+    margin-top: 20px;
+}
+
+input {
+    color: rgb(117,235,251);
+}
+
+.center_align {
+    color: rgb(0,41,122);
+    text-align: center;
+}
+
+.input-field {
+    background-color: rgb(0,41,122);
+}
